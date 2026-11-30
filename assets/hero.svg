@@ -1,84 +1,146 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Hybrid PQC: ECDSA + ML-DSA-65 Blockchain Authentication Framework">
   <defs>
+    <!-- Cinematic Deep Obsidian-Indigo Color Grading -->
     <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050814" />
-      <stop offset="55%" stop-color="#0B132B" />
-      <stop offset="100%" stop-color="#070C1B" />
+      <stop offset="0%" stop-color="#030712" />
+      <stop offset="48%" stop-color="#080F24" />
+      <stop offset="100%" stop-color="#040814" />
     </linearGradient>
 
-    <radialGradient id="glow-cyan" cx="76%" cy="32%" r="42%">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22" />
-      <stop offset="60%" stop-color="#06B6D4" stop-opacity="0.05" />
-      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
+    <!-- Ambient Atmospheric Glows -->
+    <radialGradient id="glow-cyan" cx="72%" cy="28%" r="44%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="glow-violet" cx="84%" cy="72%" r="38%">
+    <radialGradient id="glow-violet" cx="85%" cy="74%" r="40%">
       <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.24" />
-      <stop offset="60%" stop-color="#8B5CF6" stop-opacity="0.05" />
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+      <stop offset="55%" stop-color="#6D28D9" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#6D28D9" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="glow-left" cx="15%" cy="20%" r="45%">
+    <radialGradient id="glow-emerald" cx="92%" cy="50%" r="30%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-left" cx="14%" cy="22%" r="46%">
       <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.14" />
       <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
     </radialGradient>
 
+    <!-- Vignette Overlay for Depth -->
+    <radialGradient id="vignette" cx="50%" cy="50%" r="72%">
+      <stop offset="65%" stop-color="#020617" stop-opacity="0" />
+      <stop offset="100%" stop-color="#020617" stop-opacity="0.55" />
+    </radialGradient>
+
+    <!-- Typography & Accent Gradients -->
     <linearGradient id="title-accent" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="50%" stop-color="#818CF8" />
-      <stop offset="100%" stop-color="#34D399" />
+      <stop offset="45%" stop-color="#818CF8" />
+      <stop offset="78%" stop-color="#C084FC" />
+      <stop offset="100%" stop-color="#2DD4BF" />
     </linearGradient>
 
     <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45" />
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0.4" />
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.45" />
     </linearGradient>
 
     <linearGradient id="card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#111C38" stop-opacity="0.92" />
-      <stop offset="100%" stop-color="#0B1224" stop-opacity="0.95" />
+      <stop offset="0%" stop-color="#131F3D" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#091022" stop-opacity="0.96" />
+    </linearGradient>
+
+    <linearGradient id="card-highlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
 
     <linearGradient id="shield-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0EA5E9" />
-      <stop offset="55%" stop-color="#6366F1" />
-      <stop offset="100%" stop-color="#10B981" />
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#2DD4BF" />
     </linearGradient>
 
+    <linearGradient id="flow-cyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.9" />
+    </linearGradient>
+
+    <linearGradient id="flow-violet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.9" />
+    </linearGradient>
+
+    <!-- Subtle Architectural Grid -->
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.08" />
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.07" />
     </pattern>
 
+    <!-- Soft Drop Shadow & Neon Glow Filters -->
     <filter id="soft-shadow" x="-15%" y="-15%" width="130%" height="130%">
-      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#020617" flood-opacity="0.6" />
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#020617" flood-opacity="0.7" />
     </filter>
+
+    <filter id="glow-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Motion Paths for Cryptographic Data Packets -->
+    <path id="path-ecdsa" d="M 166 82 L 188 82 L 188 138 L 204 138" />
+    <path id="path-pqc" d="M 166 222 L 188 222 L 188 166 L 204 166" />
+    <path id="path-out" d="M 336 152 L 366 152" />
   </defs>
 
-  <!-- Base Container -->
+  <!-- Base Canvas & Color Grading Layers -->
   <rect x="1" y="1" width="1198" height="398" rx="18" fill="url(#bg-grad)" stroke="url(#border-grad)" stroke-width="1.5" />
   <rect x="2" y="2" width="1196" height="396" rx="17" fill="url(#grid)" />
   <rect x="2" y="2" width="1196" height="396" rx="17" fill="url(#glow-left)" />
   <rect x="2" y="2" width="1196" height="396" rx="17" fill="url(#glow-cyan)" />
   <rect x="2" y="2" width="1196" height="396" rx="17" fill="url(#glow-violet)" />
+  <rect x="2" y="2" width="1196" height="396" rx="17" fill="url(#glow-emerald)" />
+  <rect x="2" y="2" width="1196" height="396" rx="17" fill="url(#vignette)" />
 
-  <!-- Subtle Lattice / Quantum Background Motifs -->
-  <g opacity="0.18" stroke="#38BDF8" stroke-width="1" fill="none">
-    <circle cx="960" cy="200" r="145" stroke-dasharray="4 6" />
-    <circle cx="960" cy="200" r="190" stroke="#818CF8" stroke-dasharray="2 8" />
+  <!-- Top Specular Edge Highlight -->
+  <rect x="48" y="1" width="1104" height="1.5" fill="url(#card-highlight)" />
+
+  <!-- Animated Orbital Quantum Rings (Right Background) -->
+  <g transform="translate(958, 200)" fill="none">
+    <circle cx="0" cy="0" r="142" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.22" stroke-dasharray="6 10">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="42s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="0" cy="0" r="184" stroke="#818CF8" stroke-width="1" stroke-opacity="0.18" stroke-dasharray="3 12">
+      <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="58s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="0" cy="0" r="224" stroke="#2DD4BF" stroke-width="0.8" stroke-opacity="0.1" stroke-dasharray="2 16">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="76s" repeatCount="indefinite" />
+    </circle>
   </g>
 
   <!-- Left Content Area -->
   <g transform="translate(56, 56)">
-    <!-- Top Status Badge -->
+    <!-- Top Live Status Pill -->
     <g>
-      <rect x="0" y="0" width="286" height="28" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
-      <circle cx="16" cy="14" r="4" fill="#34D399" />
-      <text x="28" y="18.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.1" fill="#BAE6FD">POST-QUANTUM BLOCKCHAIN SECURITY</text>
+      <rect x="0" y="0" width="292" height="28" rx="14" fill="#0B132B" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1" />
+      <circle cx="16" cy="14" r="6" fill="#34D399" fill-opacity="0.25">
+        <animate attributeName="r" values="4;7.5;4" dur="2.6s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0.35;0.05;0.35" dur="2.6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="16" cy="14" r="3.5" fill="#34D399" />
+      <text x="29" y="18.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.15" fill="#BAE6FD">POST-QUANTUM BLOCKCHAIN SECURITY</text>
     </g>
 
     <!-- Main Heading -->
-    <text x="0" y="88" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1" fill="#F8FAFC">
+    <text x="0" y="88" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">
       Hybrid PQC
     </text>
     <text x="0" y="136" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5" fill="url(#title-accent)">
@@ -94,71 +156,111 @@
 
     <!-- Bottom Metric / Tech Pills -->
     <g transform="translate(0, 256)" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">
-      <rect x="0" y="0" width="136" height="30" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <rect x="0" y="0" width="136" height="30" rx="8" fill="#0B132B" fill-opacity="0.9" stroke="#1E3A5F" stroke-width="1" />
       <text x="68" y="19" text-anchor="middle" fill="#38BDF8">ML-DSA-65 / 44</text>
 
-      <rect x="148" y="0" width="142" height="30" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
-      <text x="219" y="19" text-anchor="middle" fill="#A78BFA">SHA3-512 Digest</text>
+      <rect x="148" y="0" width="142" height="30" rx="8" fill="#0B132B" fill-opacity="0.9" stroke="#312E81" stroke-width="1" />
+      <text x="219" y="19" text-anchor="middle" fill="#C4B5FD">SHA3-512 Digest</text>
 
-      <rect x="302" y="0" width="132" height="30" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
+      <rect x="302" y="0" width="132" height="30" rx="8" fill="#0B132B" fill-opacity="0.9" stroke="#065F46" stroke-width="1" />
       <text x="368" y="19" text-anchor="middle" fill="#34D399">EVM HybridAuth</text>
 
-      <rect x="446" y="0" width="148" height="30" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1" />
-      <text x="520" y="19" text-anchor="middle" fill="#FBBF24">100% Mitigation</text>
+      <rect x="446" y="0" width="148" height="30" rx="8" fill="#0B132B" fill-opacity="0.9" stroke="#78350F" stroke-width="1" />
+      <text x="520" y="19" text-anchor="middle" fill="#FCD34D">100% Mitigation</text>
     </g>
   </g>
 
   <!-- Right Architectural Diagram -->
-  <g transform="translate(690, 48)">
-    <!-- Connecting Flow Lines -->
-    <path d="M 110 82 L 175 82 L 175 138 L 210 138" fill="none" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.7" />
-    <path d="M 110 222 L 175 222 L 175 166 L 210 166" fill="none" stroke="#A78BFA" stroke-width="2" stroke-opacity="0.7" />
-    <path d="M 332 152 L 368 152" fill="none" stroke="#34D399" stroke-width="2.2" stroke-opacity="0.85" />
+  <g transform="translate(684, 48)">
+    <!-- Base Static Connectors -->
+    <path d="M 166 82 L 188 82 L 188 138 L 204 138" fill="none" stroke="url(#flow-cyan)" stroke-width="2" stroke-opacity="0.45" />
+    <path d="M 166 222 L 188 222 L 188 166 L 204 166" fill="none" stroke="url(#flow-violet)" stroke-width="2" stroke-opacity="0.45" />
+    <path d="M 336 152 L 366 152" fill="none" stroke="#2DD4BF" stroke-width="2.2" stroke-opacity="0.5" />
 
-    <!-- Animated-style Pulse Dots on Connectors -->
-    <circle cx="175" cy="110" r="3" fill="#38BDF8" />
-    <circle cx="175" cy="194" r="3" fill="#A78BFA" />
-    <circle cx="350" cy="152" r="3.5" fill="#34D399" />
+    <!-- Animated Signal Pulse Lines -->
+    <path d="M 166 82 L 188 82 L 188 138 L 204 138" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="10 18" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.6s" repeatCount="indefinite" />
+    </path>
+    <path d="M 166 222 L 188 222 L 188 166 L 204 166" fill="none" stroke="#C084FC" stroke-width="2" stroke-dasharray="10 18" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.6s" repeatCount="indefinite" />
+    </path>
+    <path d="M 336 152 L 366 152" fill="none" stroke="#34D399" stroke-width="2.4" stroke-dasharray="8 14" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" from="22" to="0" dur="1.2s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Moving Cryptographic Data Packets -->
+    <circle r="3.5" fill="#7DD3FC" filter="url(#glow-blur)">
+      <animateMotion dur="2.2s" repeatCount="indefinite">
+        <mpath href="#path-ecdsa" />
+      </animateMotion>
+    </circle>
+    <circle r="3.5" fill="#E9D5FF" filter="url(#glow-blur)">
+      <animateMotion dur="2.2s" begin="0.4s" repeatCount="indefinite">
+        <mpath href="#path-pqc" />
+      </animateMotion>
+    </circle>
+    <circle r="3.8" fill="#6EE7B7" filter="url(#glow-blur)">
+      <animateMotion dur="1.4s" begin="0.2s" repeatCount="indefinite">
+        <mpath href="#path-out" />
+      </animateMotion>
+    </circle>
 
     <!-- Classical ECDSA Card -->
     <g filter="url(#soft-shadow)">
-      <rect x="0" y="34" width="166" height="96" rx="12" fill="url(#card-bg)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2" />
-      <rect x="12" y="46" width="6" height="22" rx="3" fill="#38BDF8" />
-      <text x="26" y="61" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">ECDSA</text>
+      <rect x="0" y="34" width="166" height="96" rx="12" fill="url(#card-bg)" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1.2" />
+      <rect x="12" y="34" width="142" height="1" fill="url(#card-highlight)" />
+      <rect x="12" y="46" width="5" height="20" rx="2.5" fill="#38BDF8" />
+      <text x="25" y="61" font-family="'Inter', sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">ECDSA</text>
       <text x="14" y="84" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7DD3FC">SECP256k1 Curve</text>
-      <text x="14" y="102" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">Sig: 70 B · 0.48 ms</text>
+      <text x="14" y="102" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#CBD5E1">Sig: 70 B · 0.48 ms</text>
       <text x="14" y="118" font-family="'JetBrains Mono', monospace" font-size="10" fill="#64748B">Classical Security</text>
     </g>
 
     <!-- Post-Quantum ML-DSA-65 Card -->
     <g filter="url(#soft-shadow)">
-      <rect x="0" y="174" width="166" height="96" rx="12" fill="url(#card-bg)" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.2" />
-      <rect x="12" y="186" width="6" height="22" rx="3" fill="#A78BFA" />
-      <text x="26" y="201" font-family="'Inter', sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">ML-DSA-65</text>
-      <text x="14" y="224" font-family="'JetBrains Mono', monospace" font-size="11" fill="#C4B5FD">CRYSTALS-Dilithium</text>
-      <text x="14" y="242" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">Sig: 3309 B · 0.14 ms</text>
+      <rect x="0" y="174" width="166" height="96" rx="12" fill="url(#card-bg)" stroke="#A78BFA" stroke-opacity="0.48" stroke-width="1.2" />
+      <rect x="12" y="174" width="142" height="1" fill="url(#card-highlight)" />
+      <rect x="12" y="186" width="5" height="20" rx="2.5" fill="#C084FC" />
+      <text x="25" y="201" font-family="'Inter', sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">ML-DSA-65</text>
+      <text x="14" y="224" font-family="'JetBrains Mono', monospace" font-size="11" fill="#DDD6FE">CRYSTALS-Dilithium</text>
+      <text x="14" y="242" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#CBD5E1">Sig: 3309 B · 0.14 ms</text>
       <text x="14" y="258" font-family="'JetBrains Mono', monospace" font-size="10" fill="#64748B">Lattice PQC (FIPS 204)</text>
     </g>
 
     <!-- Central Hybrid AND Policy Shield Node -->
-    <g transform="translate(200, 82)" filter="url(#soft-shadow)">
-      <rect x="0" y="0" width="136" height="140" rx="14" fill="url(#card-bg)" stroke="url(#shield-grad)" stroke-width="1.8" />
+    <g transform="translate(202, 82)" filter="url(#soft-shadow)">
+      <rect x="0" y="0" width="136" height="140" rx="14" fill="url(#card-bg)" stroke="url(#shield-grad)" stroke-width="1.8">
+        <animate attributeName="stroke-opacity" values="0.75;1;0.75" dur="3.2s" repeatCount="indefinite" />
+      </rect>
+      <rect x="14" y="0" width="108" height="1" fill="url(#card-highlight)" />
+
+      <!-- Shield Aura -->
+      <circle cx="68" cy="48" r="24" fill="#38BDF8" fill-opacity="0.08">
+        <animate attributeName="r" values="22;29;22" dur="3.2s" repeatCount="indefinite" />
+        <animate attributeName="fill-opacity" values="0.12;0.03;0.12" dur="3.2s" repeatCount="indefinite" />
+      </circle>
+
       <!-- Shield Icon -->
-      <path d="M 68 18 L 90 27 V 46 C 90 61 80.5 73 68 78 C 55.5 73 46 61 46 46 V 27 Z" fill="url(#shield-grad)" fill-opacity="0.2" stroke="url(#shield-grad)" stroke-width="2" />
+      <path d="M 68 18 L 90 27 V 46 C 90 61 80.5 73 68 78 C 55.5 73 46 61 46 46 V 27 Z" fill="url(#shield-grad)" fill-opacity="0.22" stroke="url(#shield-grad)" stroke-width="2" />
       <path d="M 60 47 L 66 53 L 77 40" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
 
       <text x="68" y="99" text-anchor="middle" font-family="'Inter', sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">HYBRID AND</text>
       <text x="68" y="116" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10.5" fill="#94A3B8">KeyBind · Nonce</text>
-      <text x="68" y="131" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#34D399">Domain + Replay</text>
+      <text x="68" y="131" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#2DD4BF">Domain + Replay</text>
     </g>
 
     <!-- Output Verified Block Card -->
-    <g transform="translate(364, 102)" filter="url(#soft-shadow)">
-      <rect x="0" y="0" width="94" height="100" rx="12" fill="url(#card-bg)" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.4" />
-      <!-- Block Icon -->
-      <polygon points="47,16 67,27 47,38 27,27" fill="#34D399" fill-opacity="0.25" stroke="#34D399" stroke-width="1.5" />
-      <polygon points="27,27 47,38 47,58 27,47" fill="#10B981" fill-opacity="0.18" stroke="#34D399" stroke-width="1.5" />
-      <polygon points="67,27 47,38 47,58 67,47" fill="#059669" fill-opacity="0.18" stroke="#34D399" stroke-width="1.5" />
+    <g transform="translate(366, 102)" filter="url(#soft-shadow)">
+      <rect x="0" y="0" width="94" height="100" rx="12" fill="url(#card-bg)" stroke="#34D399" stroke-opacity="0.6" stroke-width="1.4" />
+      <rect x="10" y="0" width="74" height="1" fill="url(#card-highlight)" />
+
+      <!-- Floating Isometric Block Icon -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="3.6s" repeatCount="indefinite" />
+        <polygon points="47,16 67,27 47,38 27,27" fill="#34D399" fill-opacity="0.28" stroke="#34D399" stroke-width="1.5" />
+        <polygon points="27,27 47,38 47,58 27,47" fill="#10B981" fill-opacity="0.2" stroke="#34D399" stroke-width="1.5" />
+        <polygon points="67,27 47,38 47,58 67,47" fill="#059669" fill-opacity="0.2" stroke="#34D399" stroke-width="1.5" />
+      </g>
 
       <text x="47" y="76" text-anchor="middle" font-family="'Inter', sans-serif" font-size="11.5" font-weight="700" fill="#ECFDF5">Verified Tx</text>
       <text x="47" y="90" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" fill="#6EE7B7">EVM / Chain</text>
